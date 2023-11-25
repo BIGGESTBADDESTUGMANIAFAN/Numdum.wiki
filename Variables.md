@@ -1,5 +1,5 @@
 # Variables
-Any number that appears as a part of an expression alongside keywords is a variable. These numbers do not have fixed values like in many other programming languages, and can be reassigned new values. 
+Any number that appears midway through a line is a variable. These numbers do not have fixed values like in many other programming languages, and can be reassigned new values. 
 Numbers may be assigned any value representable by a floating-point number, but you may not intially declare a variable with a decimal place.
 
 ## Pointers
@@ -10,4 +10,4 @@ And then
 
 >3=2
 
-If you read the value of 4 it would still be three, but the value of *4 would be the value of 3, which is equal to 2.
+If you read the value of 4 it would be equal to three, but the value of *4 would be equal to the value of 3, resulting in *4 being 2.
