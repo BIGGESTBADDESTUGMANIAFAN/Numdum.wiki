@@ -13,10 +13,10 @@ When control reaches a GOTO statement, control redirects to the GOTO destination
 
 So in the code snippet:
 
-
->(code block a)
 >69
+>(code block a)
 >3
+>69
 >(code block b)
 >2
 >69
@@ -24,4 +24,6 @@ So in the code snippet:
 >1
 >GOTO{variable}
 
-If variable is equal to 1,
+when {variable} is equal to 1, code block c runs; when {variable} is equal to 2 code block b runs; when {variable} is equal to 3 code block a runs.
+
+In conclusion, you can think of GOTO statements as somewhat similar to switch case statements, except all GOTOs share the same cases.
