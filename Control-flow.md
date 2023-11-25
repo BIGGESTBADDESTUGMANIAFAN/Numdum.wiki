@@ -14,14 +14,23 @@ When control reaches a GOTO statement, control redirects to the GOTO destination
 So in the code snippet:
 
 >69
+>
 >(code block a)
+>
 >3
+>
 >69
+>
 >(code block b)
+>
 >2
+>
 >69
+>
 >(code block c)
+>
 >1
+>
 >GOTO{variable}
 
 when {variable} is equal to 1, code block c runs; when {variable} is equal to 2 code block b runs; when {variable} is equal to 3 code block a runs.
